@@ -3,7 +3,7 @@ import java.util.concurrent.*;
 
 /**
  * Pinning is not confined to the code that does it. Carriers are a shared,
- * JVM-wide resource: while they are held, every other virtual thread waits —
+ * JVM-wide resource: while they are held, every other virtual thread waits,
  * including requests that touch none of the offending code.
  *
  * A "victim" task does 1ms of trivial work. We measure how long it takes to

@@ -44,7 +44,7 @@ public class Bench {
         for (int i = 0; i < TASKS; i++) ex.submit(() -> { block(); return null; });
     }
 
-    /** Each task owns its lock, so nothing contends - any slowdown is pinning, not waiting. */
+    /** Each task owns its lock, so nothing contends. Any slowdown is pinning, not waiting. */
     static void submitSynchronized(ExecutorService ex) {
         for (int i = 0; i < TASKS; i++) {
             final Object lock = new Object();

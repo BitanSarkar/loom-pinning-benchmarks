@@ -5,7 +5,7 @@ import java.util.concurrent.*;
 
 /**
  * Same comparison as Bench, but the blocking is a real TCP round-trip against a
- * local server that delays before replying — actual socket reads, not Thread.sleep.
+ * local server that delays before replying: actual socket reads, not Thread.sleep.
  */
 public class RealIO {
     static final int TASKS = 1000, DELAY_MS = 100, POOL = 200;

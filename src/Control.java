@@ -4,8 +4,8 @@ import java.util.concurrent.locks.ReentrantLock;
 
 /**
  * Separates two things that look identical from the outside:
- *   contention — tasks genuinely waiting for each other (a shared lock)
- *   pinning    — tasks not waiting for anything, but holding a carrier hostage
+ *   contention: tasks genuinely waiting for each other (a shared lock)
+ *   pinning:    tasks not waiting for anything, but holding a carrier hostage
  * Crossing lock type against sharing isolates which one costs what.
  */
 public class Control {
